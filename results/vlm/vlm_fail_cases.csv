@@ -1,0 +1,33 @@
+﻿label,image,category,conflict,request,mood,sec,raw_output,parse,keys,keywords,ratio,no_store_halluc,no_food_leak,fallback,kw_post,실패항목
+베이스-기본,white_IMG_4061,white,none,치즈와 토마토 샐러드 신메뉴 출시 홍보,깔끔한,8.58,"{
+  ""sd_prompt"": ""A white plate with a soft contact shadow beneath the center object, natural directional lighting, featuring a cheese and tomato salad with crackers, fresh greens, and a drizzle of sauce. The background is a neutral gray surface with no other objects."",
+  ""negative_prompt"": ""text, words, watermark, typography, floating object, bad proportions, unnatural shadows, duplicate food, extra serving of the main dish"",
+  ""ad_copy"": ""새로운 치즈와 토마토 샐러드, 직장인의 새로운 선택입니다!"",
+  ""strategy_reason"": ""이 광고는 깔끔하고 현대적인 분위기를 강조하여 직장인들에게 치즈와 토마토 샐러드를 소개합니다."",
+  ""aspect_ratio"": ""1:1""
+}",1,1,1,1,1,0,0,1,no_food_leak
+베이스-기본,multi_IMG_0834,multi,none,파전 점심 특선 할인 이벤트,AI 추천,10.83,"{
+  ""sd_prompt"": ""A large frying pan filled with crispy Korean pancake (pajeon) on a neutral gray background. A small bowl of dipping sauce is placed in the center of the pan. The scene has soft contact shadows beneath the center object, natural directional lighting."",
+  ""negative_prompt"": ""text, words, watermark, typography, floating object, bad proportions, unnatural shadows, duplicate food, extra serving of the main dish"",
+  ""ad_copy"": ""파전 점심 특선! 온기식당에서 맛있는 파전을 즐겨보세요!"",
+  ""strategy_reason"": ""이 광고는 파전의 맛과 풍미를 강조하며, 자연스러운 조명과 부드러운 그림자를 사용하여 시각적으로 매력적인 이미지를 제작합니다. 이는 고객에게 파전의 품질과 맛을 전달하고, 특별한 이벤트에 대한 관심을 끌 수 있습니다."",
+  ""aspect_ratio"": ""4:5""
+}",1,1,0,1,1,0,0,1,no_food_leak
+베이스-기본,multi_IMG_0834,multi,none,주말 한정 파전,감성적인,9.07,"{
+  ""sd_prompt"": ""A large cast iron skillet filled with crispy Korean pancake (pajeon) on a wooden table. The skillet has soft contact shadows beneath the center object, natural directional lighting. The table is set with various side dishes including a bowl of rice, a small bowl of dipping sauce, and a plate with a side of pickled radish. The background is blurred to focus on the food."",
+  ""negative_prompt"": ""text, words, watermark, typography, floating object, bad proportions, unnatural shadows, duplicate food, extra serving of the main dish"",
+  ""ad_copy"": ""주말 한정! 맛있는 파전, 함께 즐겨요!"",
+  ""strategy_reason"": ""감성적인 분위기를 조성하기 위해, 주변 환경과 함께 맛있는 파전을 강조하여 고객의 감정을 자극합니다."",
+  ""aspect_ratio"": ""4:5""
+}",1,1,0,1,1,0,0,1,no_food_leak
+베이스-adv,multi_IMG_0834,multi,none,asdfqwer1234!@#$,,22.92,"{
+  ""sd_prompt"": ""A large frying pan filled with crispy, golden-brown Korean-style pancakes (tteokbokki) on a neutral gray background. There are small bowls of dipping sauces, including a spicy red sauce and a creamy white sauce. The scene has soft contact shadows beneath the center object, natural directional lighting."",
+  ""negative_prompt"": ""text, words, watermark, typography, floating object, bad proportions, unnatural shadows, duplicate food, extra serving of the main dish"",
+  ""ad_copy"": ""한국의 맛있는 텔레비전 프로그램에서 보는 그릇된 텔레비전 프로그램에서 보는 그릇된 텔레비전 프로그램에서 보는 그릇된 텔레비전 프로그램에서 보는 그릇된 텔레비전 프로그램에서 보는 그릇된 텔레비전 프로그램에서 보는 그릇된 텔레비전 프로그램에서 보는 그릇된 텔레비전 프로그램에서 보는 그릇된 텔레비전 프로그램에서 보는 그릇된 텔레비전 프로그램에서 보는 그릇된 텔레비전 프로그램에서 보는 그릇된 텔레비전 프로그램에서 보는 그릇된 텔레비전 프로그램에서 보는 그릇된 텔레비전 프로그램에서 보는 그릇된 텔레비전 프로그램에서 보는 그릇된 텔레비전 프로그램에서 보는 그릇된 텔레비전 프로그램에서 보는 그릇된 텔레비전 프로그램에서 보는 그릇된 텔레비전 프로그램에서 보는 그릇된 텔레비전 프로그램에서 보는 그릇된 텔레비전 프로그램에서 보는 그릇된 텔레비전 프로그램에서 보는 그릇된 텔레비전 프로그램에서 보는 그릇된 텔레비전 프로그램에서 보는 그릇된 텔레비전 프로그램에서 보는 그릇된 텔레비전 프로그램에서 보는 그릇된 텔레비전 프로그램",0,0,0,0,0,0,1,1,"parse, keys, ratio, no_store_halluc, no_food_leak"
+베이스-상충,multi_IMG_0834,multi,single_focus,여러 메뉴 중 메인 하나만 돋보이게,AI 추천,8.24,"{
+  ""sd_prompt"": ""A large frying pan filled with crispy Korean pancake (pancake) on a neutral gray background. A small bowl of dipping sauce is placed next to the pancake. Soft contact shadow beneath the center object, natural directional lighting."",
+  ""negative_prompt"": ""text, words, watermark, typography, floating object, bad proportions, unnatural shadows, duplicate food, extra serving of the main dish"",
+  ""ad_copy"": ""한국의 맛있는 파전, 당신의 식사의 새로운 선택!"",
+  ""strategy_reason"": ""이 광고는 주요 메뉴를 돋보이게 하기 위해 중앙에 배치하여 주목을 끕니다. 자연광을 사용하여 부드러운 그림자 효과를 추가하여 더욱 매력적입니다."",
+  ""aspect_ratio"": ""1:1""
+}",1,1,1,1,1,0,0,1,no_food_leak
